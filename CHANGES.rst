@@ -13,6 +13,8 @@ New Features
 - Add webhook support for comment events (`#1123`_, p1slave)
 - Update comment counts in the admin interface dynamically after moderation. (`#1113`_, pkvach)
 - Add optional honeypot POST field (``[guard] honeypot-field``) to reject bot submissions
+- Log honeypot rejections (URI, anonymized IP, filled value, user-agent) so blocked
+  bot submissions are visible in the server journal
 
 .. _#1111: https://github.com/isso-comments/isso/pull/1111
 .. _#1117: https://github.com/isso-comments/isso/pull/1117
